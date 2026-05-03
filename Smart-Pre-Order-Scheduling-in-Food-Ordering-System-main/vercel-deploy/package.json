@@ -1,0 +1,9 @@
+{
+  "name": "crave-food-ordering",
+  "version": "1.0.0",
+  "description": "Crave - Smart Food Pre-Ordering & Scheduling System",
+  "private": true,
+  "dependencies": {
+    "razorpay": "^2.9.3"
+  }
+}
